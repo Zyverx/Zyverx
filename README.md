@@ -6,8 +6,9 @@
 
 ### Data Scientist · Data Analyst
 
-**I build ML models and ship them to production — forecasting, scoring and recommendation APIs.**
-<br/>BSc Applied Statistics · MSc Data Science · Python · R · SQL · FastAPI · Docker
+**A statistician who ships.** I build forecasting, scoring and recommendation models
+<br/>and take them all the way to production — from raw data to FastAPI services in Docker.
+<br/>BSc Applied Statistics · MSc Data Science · Python · R · SQL
 
 <br/>
 
@@ -22,14 +23,13 @@
 
 ## 👋 About
 
-Statistician and Data Scientist (**BSc Applied Statistics**, **MSc Data Science**) who builds ML
-models and ships them to production — forecasting, scoring and recommendation APIs — and turns
-results into decisions for management and commercial teams. Strong in **Python, R, SQL, FastAPI**
-and **Docker**.
+**A statistician who ships.** I build forecasting, scoring and recommendation models and take them
+all the way to production — from raw data to **FastAPI** services in **Docker**. **BSc Applied
+Statistics**, **MSc Data Science**. **Python, R, SQL**.
 
-> 🇪🇸 **En breve.** Estadístico y científico de datos. Construyo modelos de *machine learning* y
-> los llevo a producción —forecasting, scoring y APIs de recomendación— y convierto los resultados
-> en decisiones de negocio. **Máster en Data Science** y **Grado en Estadística Aplicada** (UAB).
+> 🇪🇸 **En breve.** Un estadístico que pone modelos en producción. Construyo modelos de forecasting,
+> scoring y recomendación y los llevo hasta el final —de los datos en bruto a APIs en producción—.
+> **Máster en Data Science** y **Grado en Estadística Aplicada** (UAB).
 
 ---
 
